@@ -1,11 +1,12 @@
 {
   "name": "dashboard",
-  "version": "0.41.2",
+  "version": "0.45.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "pnpm test && next build",
+    "start": "next start",
+    "test": "node --experimental-test-module-mocks --test test/*.test.mjs"
   },
   "dependencies": {
     "@ai-sdk/react": "^3.0.148",
